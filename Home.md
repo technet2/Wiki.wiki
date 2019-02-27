@@ -1,7 +1,4 @@
----
-title: Welcome to The Wiki wiki!
-weight: 2
----
+# Welcome to The Wiki wiki!
 
 ## Moving a treasure trove of community contributions to a better place.
 
