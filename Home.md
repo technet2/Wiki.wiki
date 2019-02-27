@@ -79,11 +79,12 @@ If you would like to be a collaborator, please get in touch, or raise an issue.
 Below are some of the pages being generated and tested.
 Many of these are still 'work in progress'.
  
-* [68 Articles tagged with User Page](https://technet2.github.io/Wiki/articles/UserPages.html)
-* [130 Articles tagged with PEJL](https://technet2.github.io/Wiki/articles/PageIndex1.html)
+* [68 Articles tagged with User Page](https://technet2.github.io/Wiki/articles/Index_UserPages.html)
+* [130 Articles tagged with PEJL](https://technet2.github.io/Wiki/articles/Index_PEJL.html)
 * [Key Phrases Index](https://technet2.github.io/Wiki/articles/KeyPhrasesIndex.html) - Using [Azure Text Analytics](https://azure.microsoft.com/en-gb/services/cognitive-services/text-analytics/)
 * [Key Phrases Tally](https://technet2.github.io/Wiki/articles/KeyPhrasesTally.html) - Using [Azure Text Analytics](https://azure.microsoft.com/en-gb/services/cognitive-services/text-analytics/)
-* [Gist file example](https://technet2.github.io/Wiki/articles/GistFile.html)
+* [Popular Tags Index](https://technet2.github.io/Wiki/articles/TagIndex.html)
+* [Gist file example](https://technet2.github.io/Wiki/articles/GistFile.html) (broken)
 
 
 ## Roadmap
