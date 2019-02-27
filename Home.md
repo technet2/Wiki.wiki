@@ -10,6 +10,7 @@ These have been imported and indexed as follows:
  * [User Pages](https://technet2.github.io/Wiki/articles/UserPages.html)
  * [PEJL Tagged](https://technet2.github.io/Wiki/articles/PageIndex1.html)
  * [GithubJekyll generated full list](https://technet2.github.io/Wiki/articles)
+
 Behind this repo is an Azure Function sentinel, which periodically polls the repo.
 
 After every poll, the sentinel writes it's status to [this file](https://github.com/technet2/Sentinel/blob/master/logs/WikiSentinelStatus.json).
