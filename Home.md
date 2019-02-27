@@ -1,5 +1,5 @@
 ---
-title: # Welcome to The Wiki wiki!
+title: Welcome to The Wiki wiki!
 weight: 2
 ---
 
