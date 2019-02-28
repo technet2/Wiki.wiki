@@ -9,7 +9,7 @@ So far only articles tagged on TechNet Wiki with **[User Page](https://social.te
 These have been imported and indexed as follows: 
  * [User Pages](https://technet2.github.io/Wiki/articles/UserPages.html)
  * [PEJL Tagged](https://technet2.github.io/Wiki/articles/PageIndex1.html)
- * [GithubJekyll generated full list](https://technet2.github.io/Wiki/articles)
+ * [GitHub Jekyll generated full list](https://technet2.github.io/Wiki/articles)
 
 Behind this repo is an Azure Function sentinel, which periodically polls the repo.
 
