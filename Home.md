@@ -25,7 +25,7 @@ https://technet2.github.io/Wiki
 To honour the original HTML and CSS from TechNet Wiki, the pages have been pulled without any changes to the article body. 
 A wrapper is placed around the article to reconstruct the original TechNet Wiki branding. 
 Most of the links will take you back to TechNet Wiki, except:
-* Breadcrumb "Wiki" link - Goes to the root of the docs folder of this project
+* Breadcrumb "Wiki" link - Goes to the root folder of this project
 * Breadcrumb "TechNet Articles" link - Goes to an Index page (soon to change)
 * Breadcrumb article title - Goes to the file in this project, where you can edit the GitHub version
 * Country/language (top left) - Hard coded joke (to be replaced)
@@ -53,11 +53,11 @@ All it currently does is create a look-up file [here](https://github.com/technet
 
 ### Who can join now
 
-To become a member in this initial trial (and contribute directly) you must have an article imported [here](https://github.com/technet2/Wiki/tree/master/docs/articles), for you to claim the ownership of. All the "user pages" from TechNet WIki have now been imported. If you see your article above, you can join right now.
+To become a member in this initial trial (and contribute directly) you must have an article imported [here](https://github.com/technet2/Wiki/tree/master/articles), for you to claim the ownership of. All the "user pages" from TechNet WIki have now been imported. If you see your article above, you can join right now.
 
 1. Add your GitHub name (WITH QUOTES) to your TechNet profile, in the bio section. 
 2. Create a new ticket [here](https://github.com/technet2/Wiki/issues), with "THIS IS MINE" in the title. 
-3. Put the URL of your article, from the list [here](https://github.com/technet2/Wiki/tree/master/docs/articles) into the **description** field. 
+3. Put the URL of your article, from the list [here](https://github.com/technet2/Wiki/tree/master/articles) into the **description** field. 
 
 
 ## Gists
@@ -71,7 +71,7 @@ If you see any bugs, broken links or improvements, please add an issue to this r
 
 If you would like to be a collaborator, please get in touch, or raise an issue.
 
-[Index](https://github.com/technet2/Wiki/tree/master/docs/index) and [look up](https://github.com/technet2/Wiki/tree/master/docs/info) files are generated in various folders. Why not contribute a tool which uses this data, to generate other cross-reference or statistics files.
+[Index](https://github.com/technet2/Wiki/tree/master/index) and [look up](https://github.com/technet2/Wiki/tree/master/info) files are generated in various folders. Why not contribute a tool which uses this data, to generate other cross-reference or statistics files.
 
 
 ## Indexes
