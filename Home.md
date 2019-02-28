@@ -7,8 +7,8 @@ This project is an experiment in moving the content and functionality of the wor
 So far only articles tagged on TechNet Wiki with **[User Page](https://social.technet.microsoft.com/wiki/contents/articles/tags/User+Page/default.aspx)** or **[PEJL](https://social.technet.microsoft.com/wiki/contents/articles/tags/PEJL/default.aspx)** on [Microsoft TechNet Wiki](https://social.technet.microsoft.com/wiki).
 
 These have been imported and indexed as follows: 
- * [User Pages](https://technet2.github.io/Wiki/articles/UserPages.html)
- * [PEJL Tagged](https://technet2.github.io/Wiki/articles/PageIndex1.html)
+ * [User Pages](https://technet2.github.io/Wiki/articles/Index_UserPages.html)
+ * [PEJL Tagged](https://technet2.github.io/Wiki/articles/Index_PEJL.html)
  * [GitHub Jekyll generated full list](https://technet2.github.io/Wiki/articles)
 
 Behind this repo is an Azure Function sentinel, which periodically polls the repo.
