@@ -28,16 +28,7 @@ Most of the links will take you back to TechNet Wiki, except:
  
 ## How to become a member
 
-"Labels" are only visible to members and contributors. Therefore, the phrase "THIS IS MINE" can now be added to the **title** of an issue, with the GitHub file reference still in the issue **description field**. This will authenticate the GitHub user against their TechNet profile as above, but also add the user as a member of the organisation and team. If you try this, you will receive an email from GitHub with the invitation to join. You will then have full member access to update documents, just like on TechNet Wiki.
-
-
-### Who can join now
-
-To become a member in this initial trial (and contribute directly) you must have an article imported [here](https://github.com/technet2/Wiki/tree/master/articles), for you to claim the ownership of. All the "user pages" from TechNet WIki have now been imported. If you see your article above, you can join right now.
-
-1. Add your GitHub name (WITH QUOTES) to your TechNet profile, in the bio section. 
-2. Create a new ticket [here](https://github.com/technet2/Wiki/issues), with "THIS IS MINE" in the title. 
-3. Put the URL of your article, from the list [here](https://github.com/technet2/Wiki/tree/master/articles) into the **description** field. 
+Read the [Members page](https://github.com/technet2/Wiki/wiki/Members) of the Wiki for instructions on how to contribute directly.
 
 
 ## Gists

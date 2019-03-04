@@ -17,13 +17,13 @@ If you want to join the effort and do not yet have a Wiki "User Page", please cr
 
 1. Add your GitHub name (WITH QUOTES) to your TechNet profile, in the bio section. 
 
-![](/Wiki/Wiki/Media/TNW-Profile-Bio.PNG)
+![](https://github.com/technet2/Wiki/blob/master/wikiImages/TNW-Profile-Bio.PNG)
 
 2. Create a new ticket [here](https://github.com/technet2/Wiki/issues), with only "THIS IS MINE" in the title. 
 
 3. Put the URL of your article, from the list [here](https://github.com/technet2/Wiki/tree/master/articles) into the **description** field. 
 
-![](/Wiki/Wiki/Media/TNW-Profile-Bio.PNG)
+![](https://github.com/technet2/Wiki/blob/master/wikiImages/ThisIsMine.PNG)
 
 As shown above the title will be converted by the sentinel into a "label", which triggers the checking process.
 
@@ -32,3 +32,5 @@ The Sentinel runs every five minutes. You can check the frequency, status and la
 When the process is successful, it will create [a look-up file in this folder](https://github.com/technet2/Wiki/tree/master/authors)
 
 If there are errors, these should be written to a file, within the date structure from [this logs folder](https://github.com/technet2/Sentinel/tree/master/logs).
+
+In most cases, you should also get a comment added to the ticket, which will be closed when processed.
