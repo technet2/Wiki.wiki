@@ -79,7 +79,7 @@ All it currently does is create a look-up file [here](https://github.com/technet
 3. Poll TechNet and import articles, when revised on TechNet
 
 
-<div onclick="window.open('www.test.com','_blank');">Something To Click On</div>
+<div style="color:red" onClick="window.open('www.test.com','_blank');">Something To Click On</div>
 
 <a href="window.open('www.test.com','_blank');">click</a>
 
