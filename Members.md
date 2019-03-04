@@ -29,7 +29,7 @@ As shown above the title will be converted by the sentinel into a "label", which
 
 The Sentinel runs every five minutes. You can check the frequency, status and last poll time in [this log file](https://github.com/technet2/Sentinel/blob/master/logs/WikiSentinelStatus.json)
 
-When the process is successful, it will create [a look-up file in this folder](https://github.com/technet2/Wiki/tree/master/authors)
+When the process is successful, it will create <a href="https://github.com/technet2/Wiki/tree/master/authors">a look-up file in this folder</a>
 
 If there are errors, these should be written to a file, within the date structure from [this logs folder](https://github.com/technet2/Sentinel/tree/master/logs).
 
