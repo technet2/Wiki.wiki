@@ -11,12 +11,6 @@ These have been imported and indexed as follows:
  * [PEJL Tagged](https://technet2.github.io/Wiki/articles/Index_PEJL.html)
  * [GitHub Jekyll generated full list](https://technet2.github.io/Wiki/articles)
 
-Behind this repo is an Azure Function sentinel, which periodically polls the repo.
-
-After every poll, the sentinel writes it's status to [this file](https://github.com/technet2/Sentinel/blob/master/logs/WikiSentinelStatus.json).
-
-If there are polling errors, they are written to a file within the date structure from [this logs folder](https://github.com/technet2/Sentinel/tree/master/logs).
-
 ## GitHub Pages
 
 If you are looking at the 'raw' repository file view of this markdown file, the pages are designed to be viewed below:
@@ -31,20 +25,6 @@ Most of the links will take you back to TechNet Wiki, except:
 * Country/language (top left) - Hard coded joke (to be replaced)
 * Links which refer to an anchor within an article - Point to the same article, not the TechNet version
 
-
-## Function Labels
-
-This service uses "Labels" to act on user commands.
-
-
-### THIS IS MINE (live only for members)
-
-Use this label to identify one of your articles, so that the service can check for your Ownership Proof. 
-All it currently does is create a look-up file [here](https://github.com/technet2/Wiki/tree/master/authors)
- * Your GitHub login name must be in double quotes, in your TechNet Wiki Profile. In the biography section.
- * Create an issue, add the THIS IS MINE label and paste a url to one of the GitHub articles.
- * You must be the owner of the article
- 
  
 ## How to become a member
 
@@ -86,6 +66,20 @@ Many of these are still 'work in progress'.
 * [Popular Tags Index](https://technet2.github.io/Wiki/articles/TagIndex.html)
 * [Gist file example](https://technet2.github.io/Wiki/articles/GistFile.html) (broken)
 
+
+## Function Labels
+
+There is a sentinel monitoring this repository, which uses "Labels" to act on user commands.
+
+
+### THIS IS MINE 
+(No longer needed, left for demonstration purposes)
+
+Use this label to identify one of your articles, so that the service can check for your Ownership Proof. 
+All it currently does is create a look-up file [here](https://github.com/technet2/Wiki/tree/master/authors)
+ * Your GitHub login name must be in double quotes, in your TechNet Wiki Profile. In the biography section.
+ * Create an issue, add the THIS IS MINE label and paste a url to one of the GitHub articles.
+ * You must be the owner of the article
 
 ## Roadmap
 
