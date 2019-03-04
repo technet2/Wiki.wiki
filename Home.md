@@ -77,3 +77,11 @@ All it currently does is create a look-up file [here](https://github.com/technet
 1. Auto-create collaborators from ownership profile matches.
 2. Finish the IMPORT THIS function
 3. Poll TechNet and import articles, when revised on TechNet
+
+
+<div onclick="window.open('www.test.com','_blank');">Something To Click On</div>
+
+<a href="window.open('www.test.com','_blank');">click</a>
+
+<a href="Javascript:window.open('www.test.com','_blank');">click2</a>
+
